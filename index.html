@@ -1,0 +1,45 @@
+cloud project presentation
+
+ Common dork patterns
+ 
+    site:{}
+
+    intitle:{}
+
+    inurl:
+
+    filetype:
+
+    site:{} inurl:
+
+    site:{} intitle
+
+    site:{} filetype
+
+
+  Keywords or targets
+
+
+    login
+
+    admin
+
+    password
+
+    confidential
+
+    report
+
+
+  Domain examples (replace with your test domains!)
+domains 
+    example.com
+    testsite.local
+    university.edu
+
+
+  Generate queries
+for domain in domains:
+    for keyword in keywords:
+        for pattern in dorks:
+            print(pattern.format(domain, keyword))
